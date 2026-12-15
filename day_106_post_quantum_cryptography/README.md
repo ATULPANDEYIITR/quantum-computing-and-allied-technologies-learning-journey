@@ -1,5 +1,3 @@
-# 6. README.md
-
 # Post-Quantum Cryptography Fundamentals
 
 ## 1. Project Overview
